@@ -6,6 +6,7 @@
 - [Active Directory Home Lab](https://github.com/cyber-sho/ActiveDirectoryLab)
 - [SIEM-Home-Lab](https://github.com/cyber-sho/SIEM-Home-Lab)
 - [Vulnerability-Management-Homelab](https://github.com/cyber-sho/Vulnerability-Management-HomeLab)
+- [Homelab Setup With Proxmox] (https://github.com/cyber-sho/Proxmox-Setting-up-Homelab)
 
 <h2>Certifications</h2>
 
